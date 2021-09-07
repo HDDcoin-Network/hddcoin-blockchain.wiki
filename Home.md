@@ -18,12 +18,10 @@
 * [Reference Farming Hardware](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Reference-Farming-Hardware)
 * [Farming on Many Machines](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Farming-on-many-machines)
 * [Good Security Practices on Many Machines](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Good-Security-Practices-on-Many-Machines)
-* [HDDcoinlisp Documentation (Official)](https://hddcoinlisp.com/)
-* [HDDcoinlisp Notes](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/HDDcoinLisp/)
 * [Timelords and Cluster Timelords](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Timelords)
 * [Release Notes](https://www.hddcoin.org/releases/)
 * [RPC Interfaces](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/RPC-Interfaces)
-* [Sync Issues - Port 8444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-8444)
+* [Sync Issues - Port 28444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-8444)
 * [Logging Messages Reference](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Logging-Messages-Reference)
 
 The items below remain useful but we have implemented a significant revision to the consensus algorithm. We invite your comments and questions on our **[working draft of new consensus](https://docs.google.com/document/d/1tmRIb7lgi4QfKkNaxuKOBHRmwbVlGL4f7EsBDr_5xZE/edit)**.
