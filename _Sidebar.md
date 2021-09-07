@@ -3,8 +3,6 @@
 * [Install instructions](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/INSTALL)
 * [Quick Start Guide](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Quick-Start-Guide)
 * [FAQ](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/FAQ) - Frequently Asked Questions
-* [Pooling FAQ](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Pooling-FAQ)
-* [Pooling User Guide](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Pooling-User-Guide)
 * [HDDcoin Project FAQ](https://www.hddcoin.org/faq/)
 * [Plotting Basics](https://www.hddcoin.org/2021/02/22/plotting-basics.html)
 * [Plot Sizes (k-sizes)](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/k-sizes)
