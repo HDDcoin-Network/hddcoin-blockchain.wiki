@@ -92,7 +92,7 @@ cd hddcoin-blockchain
 hddcoin stop -d all
 deactivate
 git fetch
-git checkout latest
+git checkout main
 git reset --hard FETCH_HEAD --recurse-submodules
 
 # If you get RELEASE.dev0 then delete the package-lock.json in hddcoin-blockchain-gui and install.sh again
