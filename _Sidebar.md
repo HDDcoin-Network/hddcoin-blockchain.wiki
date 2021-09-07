@@ -19,4 +19,4 @@
 * [Timelords and Cluster Timelords](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Timelords)
 * [Release Notes](https://www.hddcoin.org/releases/)
 * [RPC Interfaces](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/RPC-Interfaces)
-* [Resolve Sync Issues - Port 8444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-28444)
+* [Resolve Sync Issues - Port 28444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-28444)
