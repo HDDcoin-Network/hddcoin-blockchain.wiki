@@ -1,0 +1,1 @@
+[HDDcoin Network](https://www.hddcoin.org/) - Green money for a digital world.
