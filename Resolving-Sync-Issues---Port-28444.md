@@ -1,10 +1,10 @@
 Port forwarding port 28444 can solve many sync issues and it helps improve HDDcoin's network health.
 
-Port 28444 is the [port](https://en.wikipedia.org/wiki/Port_%28computer_networking%29) through which other HDDcoin computers can communicate with your PC. When you set up port forwarding on port 228444, the HDDcoin software on your computer can quickly talk to other PCs, link up, and start downloading and syncing with the HDDcoin blockchain.
+Port 28444 is the [port](https://en.wikipedia.org/wiki/Port_%28computer_networking%29) through which other HDDcoin computers can communicate with your PC. When you set up port forwarding on port 28444, the HDDcoin software on your computer can quickly talk to other PCs, link up, and start downloading and syncing with the HDDcoin blockchain.
 
-The network is undergoing rapid growth and expansion. Many of the newly arrived HDDcoin peers (computers) do not open up port 228444. It makes it very hard for the network. So please port forward on port 228444!
+The network is undergoing rapid growth and expansion. Many of the newly arrived HDDcoin peers (computers) do not open up port 28444. It makes it very hard for the network. So please port forward on port 28444!
 
-Use this link to check if your router's port 228444 is closed: [https://portchecker.co/](https://portchecker.co/)
+Use this link to check if your router's port 28444 is closed: [https://portchecker.co/](https://portchecker.co/)
 
 # What to do
 

@@ -106,23 +106,23 @@ Run `hddcoin plots check -n 30` to try 30 sample challenges for each plot. Each 
 
 For some routers, UPnP is enabled automatically, but for others, you might have to go into your router settings and enable UPnP manually. Sometimes restarting the router is also necessary.
 
-Another option is port forwarding, where you tell your router/NAT to forward requests on port 8444 or 58444 for testnet to your machine.
+Another option is port forwarding, where you tell your router/NAT to forward requests on port 28444 or 38444 for testnet to your machine.
 
 ## Why should I not run more than one node on a home network and what's this about UPnP?
 
-First, running more than one node with the same private keys on your home network is wasting bandwidth by syncing two copies of the blockchain over your download link. You can get the same results by running one node and [using multiple harvesters](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Farming-on-many-machines) on multiple computers. Second, if you have [uPnP](https://www.homenethowto.com/ports-and-nat/upnp-automatic-port-forward/) enabled on both nodes and your home router supports uPnP (and most do) it will cause both of your nodes to not sync the blockchain. You need to disable uPnP on all or all but one node behind a uPnP enabled router. The CLI command `hddcoin configure --enable-upnp false` will turn uPnP off on a node. It requires a restart of the node to take effect. If you disable UPnP on all but one of your nodes then your local router will forward inbound 8444 traffic to the one node and the rest will now be able to connect to the network but just will not accept inbound connections from the network.
+First, running more than one node with the same private keys on your home network is wasting bandwidth by syncing two copies of the blockchain over your download link. You can get the same results by running one node and [using multiple harvesters](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Farming-on-many-machines) on multiple computers. Second, if you have [uPnP](https://www.homenethowto.com/ports-and-nat/upnp-automatic-port-forward/) enabled on both nodes and your home router supports uPnP (and most do) it will cause both of your nodes to not sync the blockchain. You need to disable uPnP on all or all but one node behind a uPnP enabled router. The CLI command `hddcoin configure --enable-upnp false` will turn uPnP off on a node. It requires a restart of the node to take effect. If you disable UPnP on all but one of your nodes then your local router will forward inbound 28444 traffic to the one node and the rest will now be able to connect to the network but just will not accept inbound connections from the network.
 
 ## Why does my node have no connections? How can I get more connections?
 
 Step 1. Make sure you are running the most recent version of the HDDcoin software. Check out the [INSTALL](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/INSTALL) page.
 
-Step 2. If your node has no connections, it could be one of many reasons. The most likely reason is that there are no users with space to have new connections, so you cannot connect to them. To solve this, you should  try opening port 8444 on your router so other peers can connect to you. Follow the steps here: [Resolving Sync Issues Port 8444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-8444)
+Step 2. If your node has no connections, it could be one of many reasons. The most likely reason is that there are no users with space to have new connections, so you cannot connect to them. To solve this, you should  try opening port 28444 on your router so other peers can connect to you. Follow the steps here: [Resolving Sync Issues Port 28444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-28444)
 
-Port 8444 is the port through which other HDDcoin computers can communicate with your PC. When you set up port forwarding on port 8444, the HDDcoin software on your computer can quickly talk to other PCs, link up, and start downloading and syncing with the HDDcoin blockchain.
+Port 28444 is the port through which other HDDcoin computers can communicate with your PC. When you set up port forwarding on port 28444, the HDDcoin software on your computer can quickly talk to other PCs, link up, and start downloading and syncing with the HDDcoin blockchain.
 
-The network is undergoing rapid growth and expansion. Many of the newly arrived HDDcoin peers (computers) do not open up port 8444. It makes it very hard for the network. So please port forward on port 8444!
+The network is undergoing rapid growth and expansion. Many of the newly arrived HDDcoin peers (computers) do not open up port 28444. It makes it very hard for the network. So please port forward on port 28444!
 
-Use this link to check if your router's port 8444 is closed: [https://portchecker.co/](https://portchecker.co/)
+Use this link to check if your router's port 28444 is closed: [https://portchecker.co/](https://portchecker.co/)
 
 
 Step 3: You might need to disable UPnP in the config file (~/.hddcoin/mainnet/config/config.yaml) or by using the cli command `hddcoin configure -upnp false`. You might have multiple nodes running on the same machine, or in the same wifi network. Make sure to close all HDDcoin applications on your computer. Also check your firewall or antivirus software, which might be blocking connections. 

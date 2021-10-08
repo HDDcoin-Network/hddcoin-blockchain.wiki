@@ -14,7 +14,7 @@ Once in the directory you can run `mkdir db` and `cd db` respectively on linux o
 ## Step 5. Download the Official Testnet DB
 For linux users `wget https://download.hddcoin.org/testnet7/blockchain_v1_testnet7.sqlite` while in the directory. Windows users can just download it normally and move it to the db folder.
 ## Step 6. Starting your node and Getting Peers
-Both windows and linux users need to run `hddcoin keys generate` if you don't have keys already. Then you need to start your node by running `hddcoin start farmer`. Once your node is started run `hddcoin show -a testnet-node.hddcoin.org:58444` Then Finally run `hddcoin wallet show` And state that you don't have a backup
+Both windows and linux users need to run `hddcoin keys generate` if you don't have keys already. Then you need to start your node by running `hddcoin start farmer`. Once your node is started run `hddcoin show -a testnet-node.hddcoin.org:38444` Then Finally run `hddcoin wallet show` And state that you don't have a backup
 ## Step 7. (Optional) Getting funds.
 Go to [HDDcoin testnet faucet](https://hddcoin-faucet.com/testnet) and input your address. If it sends you to the main page that means it worked. (You will see it once you are all synced)
 Should it some how reject your request, just paste your THDD address in #testnet and ask for a few byte's.

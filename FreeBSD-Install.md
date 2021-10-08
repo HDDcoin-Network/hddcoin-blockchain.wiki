@@ -241,7 +241,7 @@ NOTE: if you need to disable UPnP - a protocol which automatically sets up port-
 sed -i .bak 's/enable_upnp: True/enable_upnp: False' ~/.hddcoin/mainnet/config/config.yaml
 ```
 
-While you don't absolutely need port 8444 forwarded to your HDDcoin node, it is advised that you do so that other peers may connect to you instead of you solely connecting to them. For the average at-home farmer it is advised you do not disable UPnP unless you absolutely know what you're doing or have another node on your local network already using the port and are planning to [Farm on Many Machines](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Farming-on-many-machines)).
+While you don't absolutely need port 28444 forwarded to your HDDcoin node, it is advised that you do so that other peers may connect to you instead of you solely connecting to them. For the average at-home farmer it is advised you do not disable UPnP unless you absolutely know what you're doing or have another node on your local network already using the port and are planning to [Farm on Many Machines](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Farming-on-many-machines)).
 
 ***
 

@@ -19,7 +19,7 @@
 * [Timelords and Cluster Timelords](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Timelords)
 * [Release Notes](https://www.hddcoin.org/releases/)
 * [RPC Interfaces](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/RPC-Interfaces)
-* [Sync Issues - Port 28444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-8444)
+* [Sync Issues - Port 28444](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-28444)
 * [Logging Messages Reference](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Logging-Messages-Reference)
 
 The items below remain useful but we have implemented a significant revision to the consensus algorithm. We invite your comments and questions on our **[working draft of new consensus](https://docs.google.com/document/d/1tmRIb7lgi4QfKkNaxuKOBHRmwbVlGL4f7EsBDr_5xZE/edit)**.

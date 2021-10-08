@@ -11,7 +11,7 @@ If you are using the MacOS or Windows builds, your keys are created during the f
 
 The minimum plot size is k=32. Plots created with Beta 8 and newer version of the hddcoin software will work on mainnet.
 
-If you want more peers and better network connectivity, you should also try opening port 8444 on your router so other peers can connect to you. Follow [this](https://bitcoin.org/en/full-node#port-forwarding) guide but using port 8444 instead of 8333. This helps the network be more decentralized. For further details about sync issues and port 8444, visit the [Resolving Sync Issues](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-8444) page.
+If you want more peers and better network connectivity, you should also try opening port 28444 on your router so other peers can connect to you. Follow [this](https://bitcoin.org/en/full-node#port-forwarding) guide but using port 28444 instead of 8333. This helps the network be more decentralized. For further details about sync issues and port 28444, visit the [Resolving Sync Issues](https://github.com/HDDcoin-Network/hddcoin-blockchain/wiki/Resolving-Sync-Issues---Port-28444) page.
 
 # Using the Command-line Interface (CLI)
 
@@ -74,7 +74,7 @@ hddcoin keys generate
 ```
 
 ### Run a full node + farmer + harvester + wallet
-To run a full node on port 8444, and connect to the mainnet, run the following command. Logs are usually at ~/.hddcoin/mainnet/logs/debug.log or ~\.hddcoin\mainnet\logs\debug.log on Windows
+To run a full node on port 28444, and connect to the mainnet, run the following command. Logs are usually at ~/.hddcoin/mainnet/logs/debug.log or ~\.hddcoin\mainnet\logs\debug.log on Windows
 
 ```bash
 sh install-gui.sh
@@ -115,7 +115,7 @@ hddcoin start simulator
 Ubuntu 20.04 LTS or newer, Amazon Linux 2, and CentOS 7.7 or newer are the
 easiest linux install environments.
 
-UPnP is enabled by default to open port 8444 for incoming connections.
+UPnP is enabled by default to open port 28444 for incoming connections.
 If this causes issues, you can disable it in `config.yaml`. Or you can run this command: `hddcoin configure -upnp false`
 Some routers may require port forwarding, or enabling UPnP
 in the router's configuration.
