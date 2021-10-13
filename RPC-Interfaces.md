@@ -41,7 +41,7 @@ More examples can be seen [here](https://github.com/HDDcoin-Network/hddcoin-bloc
 
 curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node.crt \
 --key ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node.key \
--d '{}' -H "Content-Type: application/json" -X POST https://localhost:8555/get_blockchain_state | python -m json.tool
+-d '{}' -H "Content-Type: application/json" -X POST https://localhost:28555/get_blockchain_state | python -m json.tool
 
 # Response:
 
@@ -73,7 +73,7 @@ curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node
 
 curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/wallet/private_wallet.crt \
 --key ~/.hddcoin/mainnet/config/ssl/wallet/private_wallet.key -d '{"wallet_id": 1, "new_address":true}' \
--H "Content-Type: application/json" -X POST https://localhost:9256/get_next_address | python -m json.tool
+-H "Content-Type: application/json" -X POST https://localhost:29256/get_next_address | python -m json.tool
 
 # Response
 
@@ -90,7 +90,7 @@ curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/wallet/private_wallet.crt \
 
 curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/wallet/private_wallet.crt \
 --key ~/.hddcoin/mainnet/config/ssl/wallet/private_wallet.key -d '{"wallet_id": 1}' \
--H "Content-Type: application/json" -X POST https://localhost:9256/get_wallet_balance | python -m json.tool
+-H "Content-Type: application/json" -X POST https://localhost:29256/get_wallet_balance | python -m json.tool
 
 # Response
 {
