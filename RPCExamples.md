@@ -20,7 +20,7 @@ These are just a few examples, there are more things you can do that these.
 
 ## 1. Get blockchain state
 ```bash
-curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node.key -d '{"":""}' -H "Content-Type: application/json" -X POST https://localhost:28555/get_blockchain_state
+curl --insecure --cert ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.hddcoin/mainnet/config/ssl/full_node/private_full_node.key -d '{"":""}' -H "Content-Type: application/json" -X POST https://localhost:28555/get_blockchain_state | python -m json.tool
 
 # Response
 
