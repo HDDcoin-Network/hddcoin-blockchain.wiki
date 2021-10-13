@@ -2,11 +2,11 @@ The hddcoin node and services come with a JSON rpc api server that allows you to
 TLS certificates are used to secure the communication.
 
 ### Default Ports:
-- Daemon: 55400
-- Full Node: 8555
-- Farmer: 8559
-- Harvester: 8560
-- Wallet: 9256
+- Daemon: 25400
+- Full Node: 28555
+- Farmer: 28559
+- Harvester: 28560
+- Wallet: 29256
 
 ### HTTP/JSON
 The certificates must be used when calling the RPCs from the command line, make sure to use the correct certificates for the services you are calling.
