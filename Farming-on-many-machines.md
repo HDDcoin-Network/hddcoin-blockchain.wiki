@@ -37,7 +37,7 @@ harvester:
     key: config/ssl/ca/hddcoin_ca.key
   farmer_peer:
     host: Main.Machine.IP
-    port: 8447
+    port: 28447
 ```
 6. Launch the harvester by running CLI `hddcoin start harvester -r` and you should see a new connection on your main machine in your INFO level logs.
 7. To stop the harvester, you run CLI `hddcoin stop harvester`
